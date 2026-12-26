@@ -6,7 +6,7 @@
 
 按型号和序列号查设备故障，或按楼栋和房号查物业维修记录。AI 整理现场核对事项和进度回复。
 
-[Website](https://industrial-service.lumoai.work/en) · [中文官网](https://industrial-service.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-IndustrialService/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
+[Website](https://industrial-service.lumoai.work/en) · [中文官网](https://industrial-service.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Service/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
 
 </div>
 
@@ -18,6 +18,12 @@
 - **Maintenance handoff** — Prepare the case, outstanding work and next owner for handoff. Connected teams can send it to Odoo Maintenance.
 
 ## Desktop downloads
+
+This workflow is included in Lumo Service. [**Lumo Service · v0.1.0-beta.2 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Service/releases/download/v0.1.0-beta.2/Lumo-Service-v0.1.0-beta.2-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `4e5128eb7f2f52ff52418e85ea7478580de45a7bbe65e35c67f8610ddfab3de8`
 
 Check the [download section](https://industrial-service.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
@@ -31,6 +37,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **维修交接** — 汇总工单、待处理事项和下一位负责人。已配置 Odoo 的团队可交接到维护记录。
 
 ## 下载与登录
+
+本功能已整合进 Lumo Service。[**Lumo Service · v0.1.0-beta.2 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Service/releases/download/v0.1.0-beta.2/Lumo-Service-v0.1.0-beta.2-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://industrial-service.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
